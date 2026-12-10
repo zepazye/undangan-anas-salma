@@ -9,7 +9,7 @@
 <meta property="og:image" content="https://zepazye.github.io/undangan-anas-salma/thumbnail.jpeg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="655">
+<meta property="og:image:height" content="649">
 <meta property="og:image:alt" content="Ilustrasi pixel art pengantin dan kucing oren di bawah lengkungan bunga">
 <meta property="og:url" content="https://zepazye.github.io/undangan-anas-salma/">
 <meta name="twitter:card" content="summary_large_image">
@@ -103,14 +103,6 @@ h2{font-family:var(--ps);font-size:12px;line-height:1.8;margin-bottom:.7rem;font
 .wish label{display:block;text-align:left;margin-top:.8rem}
 .wish input[type=text],.wish textarea{display:block;width:100%;margin-top:.4rem;padding:.6rem .7rem;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:0;resize:vertical}
 .wish input[type=text]:focus,.wish textarea:focus{outline:3px solid var(--rose);outline-offset:1px}
-/* cerita kami */
-.stt{text-align:center;margin-bottom:.2rem}
-.ph{text-align:left}
-.ph .yr{display:inline-block;font-family:var(--ps);font-size:8px;line-height:1.6;background:var(--ink);color:var(--gold);padding:.45rem .6rem}
-.ph h3{font-family:var(--ps);font-size:11px;line-height:1.8;font-weight:400;margin:.5rem 0 0}
-.ph .hd{display:flex;align-items:center;gap:.9rem}
-.ph .ill{flex:none;height:auto;image-rendering:pixelated}
-.ph p.tx{font-size:1rem;line-height:1.6;margin-top:.8rem}
 .wish .chip{position:relative;display:inline-block;margin:0}
 .chip input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;margin:0;cursor:pointer}
 .chip span{display:inline-block;padding:.5rem .9rem;border:3px solid var(--ink);background:#fff;font-size:.95rem}
@@ -186,7 +178,7 @@ h2{font-family:var(--ps);font-size:12px;line-height:1.8;margin-bottom:.7rem;font
  <section>
   <div class="wrap"><div class="pb pk">
    <p class="sm tw" data-t="Dengan rahmat Allah SWT, kami mengundang Anda pada pernikahan" style="margin-bottom:1rem;min-height:3em"></p>
-   <div class="nm">Anas Zufar Musyafa</div>
+   <div class="nm">Anas Zufar Musyaffa</div>
    <p class="par">Putra dari Bp. Ahmad Iksanudin<br>dan Ibu Kristianah</p>
    <span class="amp">&amp;</span>
    <div class="nm">Salma Dzakiroh</div>
@@ -321,33 +313,6 @@ const FL=asc(["..rrr..",".rrrrr.","rryyyrr","rryyyrr",".rrrrr.","..rrr..","...l.
 const HR=asc([".rr.rr.","rrwrrrr","rrrrrrr",".rrrrr.","..rrr..","...r..."]);
 const ST=asc(["..y..",".yyy.","yyyyy",".yyy.","..y.."]);
 const IFL=uri(FL),IHR=uri(HR),IST=uri(ST),ICT=uri(K);
-/* ---------- ikon cerita (piksel) ---------- */
-Object.assign(C,{v:'#4f8fb8',V:'#9cd0e6',e:'#ecd9a6'});
-const bl=(G,S,x,y)=>S.g.forEach((r,j)=>r.forEach((c,i)=>{if(c&&G.g[y+j]&&x+i>=0&&x+i<G.W)G.g[y+j][x+i]=c}));
-const ring=(G,cx,cy,R,r,c)=>{for(let y=Math.floor(cy-R);y<=Math.ceil(cy+R);y++)for(let x=Math.floor(cx-R);x<=Math.ceil(cx+R);x++){const d=(x-cx)**2+(y-cy)**2;if(d<=R*R&&d>=r*r)px(G,x,y,c)}};
-const DG={'4':["1.1","1.1","111","..1","..1"],'8':["111","1.1","111","1.1","111"]};
-const txt=(G,s,x,y,c)=>{[...s].forEach(ch=>{const m=DG[ch];m.forEach((r,j)=>[...r].forEach((v,i)=>{if(v==='1'&&G.g[y+j])G.g[y+j][x+i]=c}));x+=m[0].length+1})};
-function ic1(){const G=mk(28,24); // pantai
- el(G,19,5,4,4,'y');
- rc(G,0,14,25,4,'v');rc(G,3,15,3,1,'V');rc(G,13,16,4,1,'V');rc(G,19,14,3,1,'V');
- el(G,12,19,13,3,'e');
- [[8,17],[8,16],[9,15],[9,14],[9,13],[10,12],[10,11],[10,10]].forEach(([x,y])=>px(G,x,y,'g'));
- rc(G,5,8,5,2,'l');rc(G,11,7,6,2,'l');rc(G,3,9,3,1,'l');rc(G,15,9,3,1,'l');rc(G,9,6,3,2,'l');
- ol(G,'o');return G}
-function ic2(){const G=mk(32,14); // benang merah takdir
- rc(G,8,5,16,1,'m');rc(G,13,3,3,5,'m');rc(G,17,3,3,5,'m');rc(G,16,5,1,1,'m');px(G,14,8,'m');px(G,18,8,'m');
- ol(G,'o');bl(G,HR,0,2);bl(G,HR,23,2);return G}
-function ic3(){const G=mk(34,22); // surat niat bersegel hati
- rc(G,2,6,26,14,'c');
- for(let i=0;i<13;i++){const y=6+Math.round(i*0.6);px(G,2+i,y,'C');px(G,27-i,y,'C')}
- rc(G,2,19,26,1,'C');
- ol(G,'o');bl(G,HR,11,10);bl(G,ST,26,0);return G}
-function ic4(){const G=mk(30,20); // cincin
- ring(G,9,11,7,5,'y');ring(G,19,11,7,5,'N');
- for(let y=11;y<=18;y++)for(let x=12;x<=16;x++){const d=(x-9)**2+(y-11)**2;if(d<=49&&d>=25)px(G,x,y,'y')}
- [[9,2],[8,3],[9,3],[10,3],[9,4]].forEach(([x,y])=>px(G,x,y,'w'));
- ol(G,'o');return G}
-
 /* ---------- adegan sampul ---------- */
 const r=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
 let s=r(0,0,680,145,'#f9cba6')+r(0,145,680,150,'#fde2c4')+r(0,295,680,155,'#fff0d6');
